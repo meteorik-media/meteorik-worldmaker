@@ -15,7 +15,8 @@ Made with Godot 4.7. Interface in Spanish and English (Options, Language).
 - **Climate that follows from physics**: temperature with thermal lag, circulation cells (an Earth-like regime and an extreme-tilt one), wind-carried moisture, rain shadows behind mountains, ocean currents, continentality.
 - **Seasons, time of day and tides**: look at any month of the year, see snow and vegetation change, set a clock and watch temperature and sun height at dawn, noon, dusk and midnight, with tides from the moons that also shape the climate of the land they cover.
 - **Orbit with eccentricity**: summers and winters stop being equal.
-- **Hydrology**: rivers and lakes from the relief and the rain.
+- **Hydrology**: rivers and lakes from the relief and the rain, drawn over any view (main rivers, or main and secondary).
+- **Map projections**: equirectangular, Mercator, Robinson, Mollweide and globe, saved as PNG.
 - **Biomes** from the Koppen, Holdridge and Holdridge+ systems (heat stress, best and worst season), plus a set of extra biomes (riverside forest, oasis, wetland, monsoon forest, dry savanna) and your own.
 - **Resources** per cell, derived from climate, altitude and plates.
 - Save and load worlds as files; export to SVG on desktop.

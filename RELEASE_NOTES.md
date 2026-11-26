@@ -1,5 +1,17 @@
 # Release notes
 
+## 1.1.1
+
+- New: map projections (Pause menu). The map, as the current view paints it, redrawn as equirectangular, Mercator, Robinson, Mollweide or a globe, saved as a PNG. For maps that run past the poles, you choose how to read the parts drawn twice, including as two different halves of the planet.
+- New: rivers and lakes over any view, with a selector next to the lenses: main rivers only, or main and secondary.
+- Changed: stronger rain shadows, and air that has lost its moisture leaves less rain. Some climates differ from earlier versions.
+- New: where a place burns and freezes within a few weeks, simulated biomes turn to steppe or desert (a checkbox in the climate panel; it affects no place on an Earth-like planet).
+- Fixed: on planets whose year differs from Earth's, rain was rescaled twice in the Koppen and Holdridge results, which erased steppes and deserts.
+- Fixed: the water simulation no longer fills the map with tiny lakes near summits, and water surrounded by land is now a lake that drains to the sea.
+- Fixed: the biome brush bar (now in folding groups) and the pause menu no longer overflow.
+
+Built from the same code as Meteori-k Mapper 0.8.1.
+
 ## 1.1.0
 
 Now on itch.io: https://meteori-k.itch.io/worldmaker
