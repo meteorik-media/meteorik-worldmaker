@@ -1,5 +1,16 @@
 # Release notes
 
+## 1.1.2
+
+- New: **Export to Minecraft** (Pause menu, Windows build). Turns your world into a Minecraft Java 1.21.1 world, 1024 blocks tall, with biomes that follow its climate. Choose the scale (4 to 64 blocks per tile), the meters per block, how much to squeeze the mountains, the mods to take biomes from (vanilla, Biomes O' Plenty, Terralith, Create), the season, rivers, dry canyons and ravines, wetlands and the world border.
+- The export window measures time and size on your own computer, shows a progress bar with the time left, and can be stopped and resumed. It can use several processes at low priority and leaves memory free for other programs. Large scales can take many hours.
+- New, optional: if you have a drawn picture of your map, the export can follow its fine coastline and take the depth of the wetlands from its colours.
+- Wetlands come out as flooded ground, including flooded forests with trees standing in the water.
+- Terrain: beaches slope down to the sea, calmer grassy highlands with the jagged relief left to bare rock and snow, and rock strata that reach the core of the mountains.
+- Known limit: some water in the exported world stays still until a block next to it changes.
+
+Built from the same code as Meteori-k Mapper 0.8.2.
+
 ## 1.1.1
 
 - New: map projections (Pause menu). The map, as the current view paints it, redrawn as equirectangular, Mercator, Robinson, Mollweide or a globe, saved as a PNG. For maps that run past the poles, you choose how to read the parts drawn twice, including as two different halves of the planet.

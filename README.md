@@ -20,6 +20,7 @@ Made with Godot 4.7. Interface in Spanish and English (Options, Language).
 - **Biomes** from the Koppen, Holdridge and Holdridge+ systems (heat stress, best and worst season), plus a set of extra biomes (riverside forest, oasis, wetland, monsoon forest, dry savanna) and your own.
 - **Resources** per cell, derived from climate, altitude and plates.
 - Save and load worlds as files; export to SVG on desktop.
+- **Export to Minecraft** (Windows build): a Java 1.21.1 world with your coasts, relief, rivers and climate biomes, with optional modded biomes.
 - **Export the whole world** as CSV or JSON: every tile with 12 periods of temperature, rain, humidity, wind, insolation, sunshine hours and snow.
 - Airbrushes in the altitude tool (raise, lower, smooth) with protected height ranges.
 
